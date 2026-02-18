@@ -40,7 +40,7 @@ class Part1Tests {
         }
     }
 
-    // ---------------------- EXERCISE 2
+        // ---------------------- EXERCISE 2
     @Test
     fun `exercise 02 test immutable variable greeting`() {
         try {
